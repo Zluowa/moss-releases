@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Moss 1.0.2 下载</title>
-  <meta name="description" content="Moss 桌面端 1.0.2。安装包没有代码签名，系统会拦截，打开前请先看安装说明。Windows 版之后会自动更新。">
+  <title>Moss 内测版下载</title>
+  <meta name="description" content="从 Moss 官网获取 Windows、macOS 和 Android 安装包，查看更新日志、安装说明和校验文件。">
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
@@ -20,52 +20,24 @@
 
   <main>
     <section class="hero">
-      <p class="eyebrow">1.0.2 · 未签名</p>
-      <h1>本机工作区，把编码代理收进一个桌面端。</h1>
-      <p class="lede">Moss 跑在你自己的电脑上。连上已经登录好的编码代理，从一个仓库、一件有边界的任务开始。</p>
-      <p class="warn">安装包<strong>没有</strong>经过 Microsoft 签名。第一次打开时系统会拦截。请先看 <a href="./install/">怎么打开未签名包</a>。</p>
+      <h1>Moss 内测版下载</h1>
+      <p class="lede">官网提供 Windows 64 位、搭载 Apple 芯片的 Mac 和 Android 安装包。请在下载页查看各平台的当前版本。</p>
       <div class="actions" id="download">
-        <a class="btn primary" href="https://github.com/Zluowa/moss-releases/releases/download/v1.0.2/Moss-1.0.2-x64.exe">下载 Windows（x64，安装程序）</a>
-        <a class="btn" href="https://github.com/Zluowa/moss-releases/releases/download/v1.0.2/Moss-1.0.2-arm64.dmg">下载 Mac（Apple 芯片，dmg）</a>
+        <a class="btn primary" href="https://mossbotai.com/download">前往官网下载</a>
+        <a class="btn" href="./install/">查看安装说明</a>
       </div>
-      <p class="fine">Mac 版只支持 Apple 芯片，不会自动更新。没有 Linux 下载。</p>
+      <p class="warn">首次安装未签名的桌面端时，系统可能显示安全提示。请先核对下载来源和校验文件。</p>
     </section>
 
     <section id="notes">
-      <h2>1.0.2 这次更新</h2>
-      <ul class="notes">
-        <li>Windows 版开始自动更新：后台下载，由你决定何时重启安装。已装 1.0.2-beta.1 的 Windows 用户会自动收到这个版本。</li>
-        <li>三种登录方式：手机号、Google、企业 API Key。</li>
-        <li>新增 Kimi Code、MiniMax Code、ZCode。</li>
-        <li>新的插件页。</li>
-        <li>可以和访客分享正在进行的对话。</li>
-        <li>编码代理有新版本时，界面上直接提示更新。</li>
-        <li>界面尺寸更紧凑。</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>选平台</h2>
-      <div class="grid">
-        <article>
-          <h3>Windows</h3>
-          <p>未签名安装程序 · 64 位 · 之后自动更新</p>
-          <p>SmartScreen 会拦。点「更多信息」，再点「仍要运行」。</p>
-          <a href="https://github.com/Zluowa/moss-releases/releases/download/v1.0.2/Moss-1.0.2-x64.exe">下载 exe</a>
-        </article>
-        <article>
-          <h3>macOS</h3>
-          <p>未签名 dmg · Apple 芯片</p>
-          <p>Mac 版目前无法自动更新，每个新版本都要手动安装。0.7.2 也需要手动安装新版本。</p>
-          <a href="https://github.com/Zluowa/moss-releases/releases/download/v1.0.2/Moss-1.0.2-arm64.dmg">下载 dmg</a>
-        </article>
-      </div>
-      <p class="fine"><a href="https://github.com/Zluowa/moss-releases/releases/tag/v1.0.2">Release v1.0.2</a> 里有 SHA256SUMS。请先校验再打开。</p>
+      <h2>版本与校验文件</h2>
+      <p><a href="https://mossbotai.com/changelog">更新日志</a>列出了各版本的功能和修复。</p>
+      <p>在 <a href="https://github.com/Zluowa/moss-releases/releases">GitHub Releases</a> 选择与安装包相同的版本，下载 Windows 的 SHA256SUMS 或 macOS 的 SHA256SUMS-macOS。</p>
     </section>
   </main>
 
   <footer>
-    <p>Moss Desktop 下载频道。源码不在这个仓库。</p>
+    <p>Moss 由<a href="https://tishilabs.com/company">提市科技（上海）有限公司</a>提供。</p>
   </footer>
 </body>
 </html>

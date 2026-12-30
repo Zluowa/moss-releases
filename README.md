@@ -1,40 +1,25 @@
-# Moss Desktop Releases
+# Moss 内测版下载
 
-This repository is the public download channel and update feed for Moss Desktop. It hosts the landing page, install notes, checksums and **unsigned** packages.
+[Moss 官网下载](https://mossbotai.com/download)提供 Windows x64、搭载 Apple 芯片的 Mac 和 Android 安装包。各平台的版本可能不同，请在下载页查看对应版本。
 
-These builds are not Authenticode-signed or Apple-notarized, so Windows SmartScreen and macOS Gatekeeper will block them on first open. Read https://zluowa.github.io/moss-releases/install before opening a download.
+Moss 由[提市科技（上海）有限公司](https://tishilabs.com/company)提供。这个仓库用于分发安装包、更新元数据和校验文件。
 
-Moss source code, build infrastructure, and operational data stay in private engineering systems and are not mirrored here.
+- [安装说明](https://zluowa.github.io/moss-releases/install/)介绍 Windows 和 macOS 首次安装时可能遇到的系统提示。
+- [更新日志](https://mossbotai.com/changelog)按版本列出产品变化。
+- [桌面端最新发布](https://github.com/Zluowa/moss-releases/releases/latest)包含安装包和校验文件。[全部发布](https://github.com/Zluowa/moss-releases/releases)也包括 Android 和历史版本。
 
-## Downloads
+## 校验桌面安装包
 
-- Site: https://zluowa.github.io/moss-releases/
-- Install notes: https://zluowa.github.io/moss-releases/install
-- Release assets: https://github.com/Zluowa/moss-releases/releases
-
-Current release: **v1.0.2** (unsigned).
-
-| File | Platform |
-| --- | --- |
-| `Moss-1.0.2-x64.exe` | Windows x64 installer, unsigned |
-| `Moss-1.0.2-arm64.dmg`, `Moss-1.0.2-arm64.zip` | macOS Apple silicon, unsigned, no automatic updates |
-| `moss.yml`, `latest.yml`, `Moss-1.0.2-x64.exe.blockmap` | Update metadata read by installed Windows apps |
-| `SHA256SUMS`, `SHA256SUMS-macOS` | Checksums for Windows and macOS |
-
-## Updates
-
-Windows installs on 1.0.2-beta.1 or later update themselves from this repository. macOS builds and any 0.7.2 install don't: install each new version by hand.
-
-## Verify a download
+在对应版本的发布页下载校验文件。Windows 使用 `SHA256SUMS`，macOS 使用 `SHA256SUMS-macOS`。把下面的文件名换成实际下载的文件名，在下载目录中执行命令，核对同名文件的 SHA-256 值。若不一致，请停止安装并重新下载。
 
 ```powershell
-Get-FileHash .\Moss-1.0.2-x64.exe -Algorithm SHA256
+Get-FileHash .\Moss-VERSION-x64.exe -Algorithm SHA256
 ```
 
-```bash
-shasum -a 256 -c SHA256SUMS
+```sh
+shasum -a 256 Moss-VERSION-arm64.dmg
 ```
 
-## 提示
+## Moss downloads
 
-这里是 Moss 桌面端的公开下载仓和更新源。安装包没有代码签名，系统会拦截，打开步骤见 /install。已装 1.0.2-beta.1 及之后版本的 Windows 用户会自动收到更新；macOS 和 0.7.2 需要手动安装。源码和构建系统不会同步到本仓库。
+[Download Moss (internal beta)](https://mossbotai.com/en/download) for Windows x64, Mac with Apple silicon or Android. Check the [release notes](https://github.com/Zluowa/moss-releases/releases) for signing information and the matching desktop checksums. Read the [installation guide](https://zluowa.github.io/moss-releases/install/) before opening an unsigned package.

@@ -1,8 +1,8 @@
 # Moss releases
 
-Download site for Moss Desktop 1.0.47, unsigned.
+Install notes for Moss Desktop 1.0.49 (internal beta).
 
-- Site: https://zluowa.github.io/moss-releases/
-- Release: https://github.com/Zluowa/moss-releases/releases/tag/v1.0.47
+- Site: https://mossbotai.com/download
+- Release: https://github.com/Zluowa/moss-releases/releases/tag/v1.0.49
 
-This repository is downloads and install notes only. Product source is not here.
+[Installation guide](./install/index.html) · [All releases](https://github.com/Zluowa/moss-releases/releases)

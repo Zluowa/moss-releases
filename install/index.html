@@ -17,12 +17,12 @@
   <main>
     <h1>安装 Moss 内测版</h1>
     <p class="warn">请从 <a href="https://mossbotai.com/download">Moss 官网</a>下载安装包，并在 <a href="https://github.com/Zluowa/moss-releases/releases">GitHub Releases</a> 核对对应版本的签名说明和 SHA-256 校验值。若校验失败，请停止安装。</p>
-    <p>Moss 1.0.49 没有 Windows Authenticode，也没有 Apple 公证。系统拦截是预期的。Windows 只有第一次安装需要这样做，之后会自动更新。Mac 版不会自动更新，每个新版本都要手动安装。</p>
+    <p>Moss 1.0.49 没有 Windows Authenticode 签名，首次安装时可能出现 SmartScreen 提示。Mac 版已通过 Developer ID 签名和 Apple 公证。两个平台都支持在应用内更新。</p>
     <h2>macOS</h2>
     <ol>
       <li>打开 DMG，把 Moss 拖进「应用程序」。</li>
-      <li>第一次不要双击。按住 Control 再点 Moss，或右键「打开」。</li>
-      <li>若已拦过：系统设置 → 隐私与安全 → 「仍要打开」。</li>
+      <li>从「应用程序」打开 Moss。首次启动时，按 macOS 的提示确认打开。</li>
+      <li>如果 macOS 无法验证开发者或提示安装包已损坏，请停止安装，检查下载来源和校验值。</li>
     </ol>
     <h2>Windows</h2>
     <ol>

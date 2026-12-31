@@ -3,31 +3,32 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>怎么打开未签名的 Moss</title>
+  <title>Moss 内测版安装说明</title>
   <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
   <header class="top">
-    <a class="mark" href="../">Moss</a>
+    <a class="mark" href="https://mossbotai.com/download">Moss</a>
     <nav>
-      <a href="../">下载</a>
+      <a href="https://mossbotai.com/download">下载</a>
       <a href="./">怎么打开</a>
     </nav>
   </header>
   <main>
-    <h1>怎么打开未签名包</h1>
-    <p>Moss 1.0.47 没有 Windows Authenticode，也没有 Apple 公证。系统拦截是预期的。Windows 只有第一次安装需要这样做，之后会自动更新。Mac 版不会自动更新，每个新版本都要手动安装。</p>
+    <h1>安装 Moss 内测版</h1>
+    <p class="warn">请从 <a href="https://mossbotai.com/download">Moss 官网</a>下载安装包，并在 <a href="https://github.com/Zluowa/moss-releases/releases">GitHub Releases</a> 核对对应版本的签名说明和 SHA-256 校验值。若校验失败，请停止安装。</p>
+    <p>Moss 1.0.49 没有 Windows Authenticode 签名，首次安装时可能出现 SmartScreen 提示。Mac 版已通过 Developer ID 签名和 Apple 公证。两个平台都支持在应用内更新。</p>
     <h2>macOS</h2>
     <ol>
       <li>打开 DMG，把 Moss 拖进「应用程序」。</li>
-      <li>第一次不要双击。按住 Control 再点 Moss，或右键「打开」。</li>
-      <li>若已拦过：系统设置 → 隐私与安全 → 「仍要打开」。</li>
+      <li>从「应用程序」打开 Moss。首次启动时，按 macOS 的提示确认打开。</li>
+      <li>如果 macOS 无法验证开发者或提示安装包已损坏，请停止安装，检查下载来源和校验值。</li>
     </ol>
     <h2>Windows</h2>
     <ol>
       <li>SmartScreen 出现时点「更多信息」，再点「仍要运行」。</li>
     </ol>
-    <p class="fine"><a href="../">返回下载</a></p>
+    <p class="fine"><a href="https://mossbotai.com/download">返回下载</a></p>
   </main>
 </body>
 </html>

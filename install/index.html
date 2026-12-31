@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>怎么打开未签名的 Moss</title>
-  <meta name="description" content="Moss 1.0.2 安装包未签名。Windows SmartScreen 和 macOS Gatekeeper 会拦截。这里是逐步打开方法。">
+  <title>Moss 内测版安装与校验</title>
+  <meta name="description" content="Moss 内测版桌面安装包校验与首次安装说明。">
   <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
@@ -19,38 +19,38 @@
 
   <main>
     <section class="hero">
-      <p class="eyebrow">安装说明 · 系统会拦</p>
-      <h1>未签名包打开前先读这一页。</h1>
-      <p class="lede">Moss 1.0.2 没有 Windows Authenticode，也没有 Apple 公证。系统拦截是预期行为，不是下载坏了。</p>
-      <p class="warn">只从这个页面和 <a href="https://github.com/Zluowa/moss-releases/releases">Zluowa/moss-releases</a> 下载。其他来源的安装包请不要放行。</p>
+      <h1>安装 Moss 内测版</h1>
+      <p class="lede">从 <a href="https://mossbotai.com/download">Moss 官网</a>或 <a href="https://github.com/Zluowa/moss-releases/releases">GitHub Releases</a> 下载安装包。各版本的签名情况见对应的发布说明。</p>
+      <p class="warn">未签名的安装包可能触发系统提示。请先核对来源和 SHA-256 值。若校验失败或安全软件报毒，请停止安装。</p>
+    </section>
+
+    <section>
+      <h2>校验桌面安装包</h2>
+      <p>在对应版本的发布页找到 Windows 的 SHA256SUMS 或 macOS 的 SHA256SUMS-macOS。在下载目录内把下方文件名换成实际文件名，运行命令并与校验文件里的同名条目逐字核对。</p>
+      <pre>Get-FileHash .\Moss-VERSION-x64.exe -Algorithm SHA256</pre>
+      <pre>shasum -a 256 Moss-VERSION-arm64.dmg</pre>
     </section>
 
     <section>
       <h2>Windows SmartScreen</h2>
       <ol>
-        <li>下载 <a href="https://github.com/Zluowa/moss-releases/releases/download/v1.0.2/Moss-1.0.2-x64.exe">未签名安装程序</a>。</li>
         <li>双击后如果出现「Windows 已保护你的电脑」，点「更多信息」。</li>
         <li>再点「仍要运行」，按安装向导完成安装。</li>
-        <li>如果被 Defender 隔离，到「病毒和威胁防护」里恢复这份文件后再装。</li>
       </ol>
-      <p class="fine">只有第一次安装需要这样做。之后的版本由 Moss 在后台下载，你决定何时重启安装。</p>
+      <p class="fine">支持自动更新的 Windows 版本会在后台下载更新，你可以选择重启安装的时间。</p>
     </section>
 
     <section>
       <h2>macOS Gatekeeper</h2>
       <ol>
         <li>打开 DMG，把 Moss 拖进「应用程序」。</li>
-        <li>如果提示无法验证开发者，打开「系统设置」→「隐私与安全性」，拉到被拦记录，点「仍要打开」。</li>
-        <li>再用密码或 Touch ID 确认。</li>
+        <li>从「应用程序」打开 Moss。首次启动时，按 macOS 的提示确认打开。</li>
+        <li>如果 macOS 无法验证开发者或提示安装包已损坏，请停止安装，检查下载来源和校验值。</li>
       </ol>
-      <p class="fine">Mac 版目前无法自动更新，每个新版本都要这样手动安装一次。</p>
+      <p class="fine">当前 Mac 版已通过 Developer ID 签名和 Apple 公证，支持在应用内更新。使用旧版时，若应用提示手动更新，请从官网下载新版并覆盖安装。</p>
     </section>
 
     <section>
-      <h2>校验</h2>
-      <p>每个 Release 都有 SHA256SUMS。打开前请先对一下哈希。</p>
-      <pre>Get-FileHash .\Moss-1.0.2-x64.exe -Algorithm SHA256</pre>
-      <pre>shasum -a 256 -c SHA256SUMS</pre>
       <p><a href="../">返回首页</a> · <a href="https://github.com/Zluowa/moss-releases/releases">全部 Release</a></p>
     </section>
   </main>
